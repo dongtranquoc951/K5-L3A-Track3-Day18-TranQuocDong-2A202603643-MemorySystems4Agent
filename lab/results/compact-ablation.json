@@ -1,0 +1,29 @@
+[
+  {
+    "agent_name": "Baseline",
+    "agent_tokens_only": 5681,
+    "prompt_tokens_processed": 70783,
+    "recall_score": 0.0,
+    "response_quality": 1.0,
+    "memory_growth_bytes": 0,
+    "compactions": 0
+  },
+  {
+    "agent_name": "Advanced compact",
+    "agent_tokens_only": 5679,
+    "prompt_tokens_processed": 7015,
+    "recall_score": 1.0,
+    "response_quality": 5.0,
+    "memory_growth_bytes": 85,
+    "compactions": 48
+  },
+  {
+    "agent_name": "Advanced no compact",
+    "agent_tokens_only": 5679,
+    "prompt_tokens_processed": 71199,
+    "recall_score": 1.0,
+    "response_quality": 5.0,
+    "memory_growth_bytes": 85,
+    "compactions": 0
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "timestamp": "2026-12-02T12:07:52.709831+07:00",
+  "base_commit": "fab9df1fdb1654067011e421e7fe56078792d5dc",
+  "code_state": "Uncommitted working tree; source hashes identify the exact verified implementation.",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "offline": true,
+  "benchmark_outputs_identical": true,
+  "source_sha256": {
+    "lab/src/memory_store.py": "db3bee9557aeb277829235435061fb1e2279f19e62250b03cff95ef7f992ae0e",
+    "lab/src/agent_baseline.py": "2f9cf457591be537730b9027e5cc2e901afa34d7b0c07f0bf75040b805a6ee7b",
+    "lab/src/agent_advanced.py": "0af1b1d85e1a64a6c090b5f907806952ce2e25e0e9f3d8822736e2f7ffd591f7",
+    "lab/src/benchmark.py": "a319836a601ed5c5ab92a97cb929b9b56f127826eee66bd9a14304333b0dc05c",
+    "lab/tests/student/test_agents.py": "74c0e90f3a124bcc5852fde0ac7c14c7d96b029a1207e67159c0f4fd217053f4"
+  },
+  "runs": [
+    {
+      "log": "frozen.txt",
+      "command": [
+        "C:\\AI20k\\Documents\\Projects\\K5-L3A-Track3-Day18-TranQuocDong-2A202603643-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "lab/tools/check_frozen.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-smoke.txt",
+      "command": [
+        "C:\\AI20k\\Documents\\Projects\\K5-L3A-Track3-Day18-TranQuocDong-2A202603643-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "lab/tools/test_lab.py",
+        "--smoke",
+        "-q",
+        "--basetemp",
+        ".pytest_cache/final-smoke"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-core.txt",
+      "command": [
+        "C:\\AI20k\\Documents\\Projects\\K5-L3A-Track3-Day18-TranQuocDong-2A202603643-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "lab/tools/test_lab.py",
+        "lab/tests/autograder",
+        "-q",
+        "--basetemp",
+        ".pytest_cache/final-core"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-student.txt",
+      "command": [
+        "C:\\AI20k\\Documents\\Projects\\K5-L3A-Track3-Day18-TranQuocDong-2A202603643-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "lab/tools/test_lab.py",
+        "lab/tests/student",
+        "-q",
+        "--basetemp",
+        ".pytest_cache/final-student"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-all.txt",
+      "command": [
+        "C:\\AI20k\\Documents\\Projects\\K5-L3A-Track3-Day18-TranQuocDong-2A202603643-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "lab/tools/test_lab.py",
+        "-q",
+        "--basetemp",
+        ".pytest_cache/final-all"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "benchmark.txt",
+      "command": [
+        "C:\\AI20k\\Documents\\Projects\\K5-L3A-Track3-Day18-TranQuocDong-2A202603643-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "lab/src/benchmark.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "benchmark-repeat.txt",
+      "command": [
+        "C:\\AI20k\\Documents\\Projects\\K5-L3A-Track3-Day18-TranQuocDong-2A202603643-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "lab/src/benchmark.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "compact_ablation": {
+    "log": "compact-ablation.json",
+    "runner": "benchmark.run_agent_benchmark",
+    "training_turns": [
+      "Mình tên là Ánh Nguyệt. Mình sống ở Bảo Lộc.",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 0",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 1",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 2",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 3",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 4",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 5",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 6",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 7",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 8",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 9",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 10",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 11",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 12",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 13",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 14",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 15",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 16",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 17",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 18",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 19",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 20",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 21",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 22",
+      "Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. Trao đổi về vận hành hàng đợi và đo độ trễ xử lý. 23"
+    ],
+    "recall_question": "Tên mình và nơi mình sống là gì?",
+    "expected_contains": [
+      "Ánh Nguyệt",
+      "Bảo Lộc"
+    ],
+    "thresholds": [
+      80,
+      1000000000
+    ],
+    "keep_messages": 2,
+    "state": "Fresh TemporaryDirectory per agent; force_offline=True, live_mode=False.",
+    "verified_against_final_source": true,
+    "exit_code": 0
+  },
+  "artifact_sha256": {
+    "benchmark-repeat.txt": "d1b40326366fbf4514cad4d2f9b6ae5027d434ff348dcb0ad0e4661cbeca69a2",
+    "benchmark.txt": "d1b40326366fbf4514cad4d2f9b6ae5027d434ff348dcb0ad0e4661cbeca69a2",
+    "compact-ablation.json": "97eef3316758509e86bb838bd64d0598aef71ab0c27cd4089001367fe5458ac4",
+    "frozen.txt": "a120da0a89c5788e110d624a62ae248facde447dfc59e9f385046b5c029512a7",
+    "pytest-all.txt": "48ca16ef13aec77a761e7610217ff1ddaad960116de1a13463d31a343e8feca9",
+    "pytest-core.txt": "3c0e346ea1fd6ab38a6ffce74b13ac7608d6bf66cd0b6fcdf62aa086731dff58",
+    "pytest-smoke.txt": "f1894fa21fec5df727a0b0183aa40035944403295e6ca9bf08600621a11542c4",
+    "pytest-student.txt": "732746ecafe10f2f8569c8b94c1c4c1fdef4d751797e3332e77252b27c7a93af"
+  }
+}
